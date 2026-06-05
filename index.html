@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Selvi P - Professional Web Developer Portfolio">
+    <title>Selvi P | Web Developer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">SELVI P</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#journey">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-sun light-icon"></i>
+                    <i class="fa-solid fa-moon dark-icon"></i>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content" data-reveal="bottom">
+                    <p class="greeting">Hello, I am</p>
+                    <h1 class="name">Selvi P</h1>
+                    <h2 class="title">Software Developer</h2>
+                    <p class="intro">
+                        Dynamic, results-driven professional building scalable, innovative web solutions.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Contact Me</a>
+                        <a href="assets/Selvi_P_Resume.pdf" class="btn btn-outline" download>Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title" data-reveal="bottom">About Me</h2>
+                <div class="about-wrapper">
+                    <div class="about-image" data-reveal="right">
+                        <img src="assets/images/web_dev_skills.png" alt="Web Development Skills (React, Next.js, WordPress, Shopify, Odoo)">
+                    </div>
+                    <div class="about-content" data-reveal="left">
+                        <div class="about-text" data-delay="100">
+                            <p>
+                                Hello! I'm Selvi P, a results-driven Software Developer passionate about crafting scalable and innovative web solutions. With hands-on expertise in full-stack development, I translate complex challenges into intuitive, high-quality digital experiences.
+                            </p>
+                            <p>
+                                I specialize in modern technologies like React.js, Next.js, and Tailwind CSS for dynamic interfaces. Additionally, I leverage platforms like WordPress, Shopify, and Odoo to deliver tailored, SEO-optimized solutions for clients worldwide.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title" data-reveal="bottom">My Skills</h2>
+                <div class="skills-grid">
+                    
+                    <!-- Technologies -->
+                    <div class="skills-category glass card" data-reveal="bottom" data-delay="100">
+                        <h3><i class="fa-solid fa-code"></i> Technologies</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>JavaScript (React.js, Next.js)</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Java</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Tailwind CSS</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>MongoDB, SQL</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Concepts & Tools -->
+                    <div class="skills-category glass card" data-reveal="bottom" data-delay="200">
+                        <h3><i class="fa-solid fa-laptop-code"></i> Concepts & Web Tools</h3>
+                        <div class="badges-container">
+                            <span class="badge">DSA</span>
+                            <span class="badge">OOP</span>
+                            <span class="badge">Networking & Protocols</span>
+                            <span class="badge">Operating Systems</span>
+                            <span class="badge">Shopify</span>
+                            <span class="badge">WordPress</span>
+                            <span class="badge">Odoo</span>
+                        </div>
+                    </div>
+
+                    <!-- Other Skills -->
+                    <div class="skills-category glass card" data-reveal="bottom" data-delay="300">
+                        <h3><i class="fa-solid fa-people-arrows"></i> Soft Skills</h3>
+                        <ul class="skills-list">
+                            <li><i class="fa-solid fa-check"></i> Client Communication</li>
+                            <li><i class="fa-solid fa-check"></i> AI Prompting</li>
+                            <li><i class="fa-solid fa-check"></i> Project Management</li>
+                            <li><i class="fa-solid fa-check"></i> SEO Optimization</li>
+                            <li><i class="fa-solid fa-check"></i> Content Writing</li>
+                            <li><i class="fa-solid fa-check"></i> Leadership</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <!-- Journey Section -->
+        <section id="journey" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title" data-reveal="bottom">Professional Experience</h2>
+                <div class="two-col-grid">
+                    
+                    <!-- Education Column -->
+                    <div class="journey-column" data-reveal="right">
+                        <h3 class="column-title">Education</h3>
+                        <div class="journey-timeline">
+                            <div class="journey-item">
+                                <div class="journey-dot"></div>
+                                <div class="journey-content glass card">
+                                    <span class="journey-date"><i class="fa-regular fa-calendar"></i> 2022 - 2025</span>
+                                    <h4>B.Sc. Information Technology</h4>
+                                    <p>Nehru Arts and Science College, Coimbatore<br>CGPA: 8.3 / 10.0</p>
+                                </div>
+                            </div>
+                            <div class="journey-item">
+                                <div class="journey-dot"></div>
+                                <div class="journey-content glass card">
+                                    <span class="journey-date"><i class="fa-regular fa-calendar"></i> 2024</span>
+                                    <h4>Full Stack Web Development & RPA</h4>
+                                    <p>Certified in Full Stack Web Development and Robotic Process Automation.</p>
+                                </div>
+                            </div>
+                            <div class="journey-item">
+                                <div class="journey-dot"></div>
+                                <div class="journey-content glass card">
+                                    <span class="journey-date"><i class="fa-regular fa-calendar"></i> 2024</span>
+                                    <h4>Publications & Participations</h4>
+                                    <p>"Analysis of Job Portals" Paper<br>Web Development Hackathons</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Column -->
+                    <div class="journey-column" data-reveal="left">
+                        <h3 class="column-title">Experience</h3>
+                        <div class="journey-timeline">
+                            <div class="journey-item">
+                                <div class="journey-dot"></div>
+                                <div class="journey-content glass card">
+                                    <span class="journey-date"><i class="fa-solid fa-code"></i> React & Next.js</span>
+                                    <p>Created highly responsive websites across various industries, featuring comprehensive SEO optimization, seamless API integrations, Google Reviews implementation, and contact form integrations.</p>
+                                </div>
+                            </div>
+                            <div class="journey-item">
+                                <div class="journey-dot"></div>
+                                <div class="journey-content glass card">
+                                    <span class="journey-date"><i class="fa-solid fa-code"></i> WordPress & Shopify</span>
+                                    <p>Developed and delivered robust e-commerce websites and online stores leveraging WooCommerce and Shopify platforms.</p>
+                                </div>
+                            </div>
+                            <div class="journey-item">
+                                <div class="journey-dot"></div>
+                                <div class="journey-content glass card">
+                                    <span class="journey-date"><i class="fa-solid fa-code"></i> Odoo</span>
+                                    <p>Built and customized enterprise-level e-commerce solutions using Odoo, alongside additional WooCommerce implementations.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title" data-reveal="bottom">Featured Projects</h2>
+                <div class="projects-grid">
+                    
+                    <div class="project-card glass" data-reveal="bottom" data-delay="100">
+                        <div class="project-content">
+                            <h3>Contact API Integration</h3>
+                            <p>Developed and integrated a Contact API for MaisondeTreats, enabling seamless customer order inquiries and improving communication.</p>
+                            <div class="tech-stack">
+                                <span>API Integration</span>
+                                <span>Backend</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://maisondetreats.com/" target="_blank" class="btn btn-sm"><i class="fa-solid fa-eye"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card glass" data-reveal="bottom" data-delay="200">
+                        <div class="project-content">
+                            <h3>Live Reviews System</h3>
+                            <p>Integrated Google Reviews API for Sixty5 Street to fetch and display real-time customer reviews, enhancing trust and social proof.</p>
+                            <div class="tech-stack">
+                                <span>Google API</span>
+                                <span>Frontend</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://sixty5street.com/" target="_blank" class="btn btn-sm"><i class="fa-solid fa-eye"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card glass" data-reveal="bottom" data-delay="300">
+                        <div class="project-content">
+                            <h3>SEO-Optimized Medical Website</h3>
+                            <p>Designed and developed a fully SEO-optimized website for Rapha Rehab, significantly improving search visibility and overall performance.</p>
+                            <div class="tech-stack">
+                                <span>SEO</span>
+                                <span>Web Design</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://rapharehab.ca/" target="_blank" class="btn btn-sm"><i class="fa-solid fa-eye"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications -->
+        <section id="education" class="section alt-bg">
+            <div class="container">
+                <div class="two-col-grid">
+                    
+                    <div class="edu-col" data-reveal="right">
+                        <h2 class="section-title text-left">Education</h2>
+                        <div class="glass card edu-card">
+                            <span class="edu-year">2022 - 2025</span>
+                            <h3>B.Sc. Information Technology</h3>
+                            <h4>Nehru Arts and Science College, Coimbatore</h4>
+                            <p class="cgpa">CGPA: 8.3 / 10.0</p>
+                        </div>
+
+                        <h3 class="subsection-title mt-4">Participation</h3>
+                        <ul class="participation-list glass card">
+                            <li><i class="fa-solid fa-star"></i> Innovative Idea Presentation</li>
+                            <li><i class="fa-solid fa-star"></i> Web Development Hackathon</li>
+                            <li><i class="fa-solid fa-star"></i> Technical Quiz, Blind Coding</li>
+                            <li><i class="fa-solid fa-star"></i> Web designing Competition</li>
+                        </ul>
+                    </div>
+
+                    <div class="cert-col" data-reveal="left">
+                        <h2 class="section-title text-left">Certifications</h2>
+                        <div class="glass card cert-card">
+                            <ul class="cert-list">
+                                <li>
+                                    <i class="fa-solid fa-certificate"></i>
+                                    <div>
+                                        <strong>Full Stack Web Development</strong>
+                                        <span>2024</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-certificate"></i>
+                                    <div>
+                                        <strong>Robotic Process Automation</strong>
+                                        <span>2024</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <h3 class="subsection-title mt-4">Publications</h3>
+                        <div class="glass card pub-card">
+                            <p><strong>Paper Publication</strong> - IJCRT2504429</p>
+                            <p class="pub-title">"Analysis of Job Portals: Challenges, Advancements & Future Trends"</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title" data-reveal="bottom">Get In Touch</h2>
+                <div class="contact-wrapper">
+                    
+                    <div class="contact-info glass card" data-reveal="right">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+                        <div class="info-items">
+                            <!-- <div class="info-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+917034027925">+91 70340 27925</a>
+                            </div> -->
+                            <div class="info-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="mailto:selvipalanikumarn@gmail.com">selvipalanikumarn@gmail.com</a>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <p style="margin-bottom: 0;">Palakkad, Kerala</p>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/selvi-p/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="https://github.com/p-selvi" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="mailto:selvipalanikumarn@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+
+                    <form id="contact-form" class="contact-form glass card" data-reveal="left">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="from_name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="from_email" required placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" id="submit-btn" class="btn btn-primary w-100">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                        <div id="form-status" class="form-status"></div>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">SELVI P</div>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/selvi-p/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/p-selvi" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:selvipalanikumarn@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2026 Selvi P. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

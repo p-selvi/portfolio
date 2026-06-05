@@ -1,0 +1,245 @@
+<section class="section" id="skills-section">
+    <div class="container">
+        <h2 class="section-title">Technical Expertise</h2>
+        <p class="section-subtitle">Dedicated to excellence across these core technical domains.</p>
+        
+        <div class="skills-showcase">
+            <!-- Domain: Software Development -->
+            <div class="skill-focus-card">
+                <div class="card-inner">
+                    <div class="icon-orb"><i class="fas fa-layer-group"></i></div>
+                    <h3>Full Stack Development</h3>
+                    <p>Building scalable web architectures with modern frameworks and robust backend logic.</p>
+                    <div class="skill-tags">
+                        <span>Odoo</span>
+                        <span>Next.js</span>
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Java</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Domain: Data & Architecture -->
+            <div class="skill-focus-card">
+                <div class="card-inner">
+                    <div class="icon-orb"><i class="fas fa-database"></i></div>
+                    <h3>Data Engineering</h3>
+                    <p>Managing complex data structures and optimizing relational/non-relational databases.</p>
+                    <div class="skill-tags">
+                        <span>MongoDB</span>
+                        <span>SQL</span>
+                        <span>DSA</span>
+                        <span>OOP</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Domain: Web Presence -->
+            <div class="skill-focus-card">
+                <div class="card-inner">
+                    <div class="icon-orb"><i class="fas fa-rocket"></i></div>
+                    <h3>Web Ecosystem</h3>
+                    <p>Enhancing online presence through search optimization and e-commerce integrations.</p>
+                    <div class="skill-tags">
+                        <span>SEO</span>
+                        <span>Shopify</span>
+                        <span>WordPress</span>
+                        <span>AI Prompting</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Domain: Leadership & Strategy (Professional Card) -->
+            <div class="skill-premium-card">
+                <div class="premium-badge">STRATEGY</div>
+                <div class="card-inner">
+                    <div class="flex-header">
+                        <div class="icon-orb main"><i class="fas fa-user-shield"></i></div>
+                        <div class="text-group">
+                            <h3>Professional Leadership</h3>
+                            <p>Bridging the gap between technical complexity and business strategy.</p>
+                        </div>
+                    </div>
+                    <div class="detailed-skills">
+                        <div class="skill-chip"><i class="fas fa-check"></i> Project Management</div>
+                        <div class="skill-chip"><i class="fas fa-check"></i> Client Communication</div>
+                        <div class="skill-chip"><i class="fas fa-check"></i> Team Mentorship</div>
+                        <div class="skill-chip"><i class="fas fa-check"></i> Strategic Planning</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+.skills-showcase {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto;
+    gap: 2rem;
+}
+
+.skill-focus-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    padding: 2.5rem;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.skill-focus-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.05) 0%, transparent 60%);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.skill-focus-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-primary);
+}
+
+.skill-focus-card:hover::before {
+    opacity: 1;
+}
+
+.icon-orb {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);
+}
+
+.skill-focus-card h3 {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.skill-focus-card p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-tags span {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+    border: 1px solid var(--border-color);
+}
+
+.skill-premium-card {
+    grid-column: span 3;
+    background: linear-gradient(90deg, rgba(99, 102, 241, 0.1), rgba(236, 72, 153, 0.1));
+    border: 1px solid var(--accent-primary);
+    border-radius: 24px;
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.premium-badge {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: var(--accent-primary);
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.flex-header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+.icon-orb.main {
+    width: 80px;
+    height: 80px;
+    font-size: 2rem;
+    border-radius: 20px;
+}
+
+.text-group h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.detailed-skills {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.skill-chip {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.skill-chip i {
+    color: var(--accent-primary);
+}
+
+@media (max-width: 992px) {
+    .skills-showcase {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .skill-premium-card {
+        grid-column: span 2;
+    }
+    .detailed-skills {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .skills-showcase {
+        grid-template-columns: 1fr;
+    }
+    .skill-premium-card {
+        grid-column: span 1;
+    }
+    .flex-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    .detailed-skills {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
